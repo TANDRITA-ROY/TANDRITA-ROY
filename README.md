@@ -80,20 +80,6 @@
 
 ---
 
-### 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://ghstats.dev/api/mini?username=tandrita-roy&metric=streak&style=for-the-badge" alt="Contribution Streak" />
-</p>
-
-### 📈 Contribution Activity
-
-<p align="center">
-  <img width="95%" src="https://ghstats.dev/api/sparkline?username=tandrita-roy&days=90&width=900&height=180" alt="GitHub Contribution Activity" />
-</p>
-
----
-
 ### 🔗 Connect With Me
 
 <p align="left">
