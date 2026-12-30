@@ -80,13 +80,6 @@
 
 ---
 
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img width="49%" src="https://ghstats.dev/api/card?username=tandrita-roy&theme=tokyonight" alt="GitHub Statistics" />
-  <img width="49%" src="https://ghstats.dev/api/langs?username=tandrita-roy&theme=tokyonight&layout=compact" alt="Top Languages" />
-</p>
-
 ### 🔥 Contribution Streak
 
 <p align="center">
